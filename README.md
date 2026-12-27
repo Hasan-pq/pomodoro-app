@@ -72,8 +72,7 @@ Uygulamayı başlattıktan sonra:
 
 ## Ekran Görüntüleri
 
-> _(Buraya uygulamanızın ekran görüntülerini ekleyebilirsiniz.)_
-
+<img width="1920" height="1033" alt="image" src="https://github.com/user-attachments/assets/03bbebfa-298e-492d-8df2-d973920d681a" />
 ---
 
 ## Katkıda Bulunma
