@@ -85,10 +85,5 @@ Uygulamayı başlattıktan sonra:
 
 ---
 
-## Lisans
-
-Bu proje açık kaynaklıdır. Lütfen lisans bilgisini eklemek isterseniz `LICENSE` dosyası oluşturabilirsiniz.
-
----
 
 **Geliştirici:** [Hasan-pq](https://github.com/Hasan-pq)
